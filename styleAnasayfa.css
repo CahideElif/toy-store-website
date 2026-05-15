@@ -1,0 +1,709 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: wavy;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+    background-color: rgb(25, 172, 3);
+    width: 100%;
+    height: 110px;
+    padding: 3px;
+}
+header .baslik a h2{
+    font-size: 55px;
+    padding: 5px;
+    margin: 3px;
+    color: rgb(255, 251, 0);
+    cursor: pointer;
+    font-weight: bolder;
+    font-family:cursive;
+}
+.openMenu, .closeMenu, .ikonlar i{
+    cursor: pointer;
+    color: rgb(255, 206, 176);
+    font-size: 24px;
+    display: none;
+}
+.hamburgerMenu{
+    display: flex;
+}
+.hamburgerMenu li a{
+    padding: 5px;
+    margin: 10px;
+    font-size: 26px;
+    color:rgb(255, 241, 226);
+    font-family:cursive;
+    font-weight: bold;
+    border-radius: 8px;
+}
+header nav ul li a:hover{
+    border-bottom: 3px solid rgba(8, 116, 0, 0.673);
+    border-left: 3px solid rgba(8, 116, 0, 0.673);
+}
+.anayer{
+    width: 100%;
+    min-height: 90vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.video{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 115vh;
+    object-fit: cover;
+    z-index: -10;
+    opacity: 0.93;
+}
+.anayer .yazi{
+    display: flex; 
+    flex-direction: column;   
+    align-items: center;
+}
+
+@keyframes sol {
+    0% {
+        transform: translateX(-40rem);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+@keyframes sag {
+    0% {
+        transform: translateX(40rem);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+@keyframes buyume {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.anayer p{
+    font-size: 50px;
+    color: rgb(64, 5, 153);
+    animation: sag 1.7s ease-in-out;
+    font-weight: bold;
+    font-family: cursive;
+}
+.anayer h3{
+    font-size: 60px;
+    color: rgb(78, 6, 150);
+    animation: sol 1.7s ease-in-out;
+    font-weight: bolder;
+    font-family: cursive;
+}
+.anayer .sayfalar{ 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.anayer .sayfalar .no1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 10px;
+    margin:1% 10%;
+    width: 250px;
+    height: 180px;
+    box-sizing: border-box;
+    text-align: center;
+    background-color:#f6d87d75;
+    border-radius: 20px;
+    animation: buyume 2s ease-in-out;
+    overflow: hidden;
+}
+.no1 a{
+    font-size: 35px;
+    color: rgb(67, 3, 33);
+    font-weight: bold;
+    font-family: cursive;
+    z-index: 1;
+}
+.bgVideo{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    z-index: -1;
+}
+.anayer .sayfalar .no1:hover{
+    transform: scale(1.2);
+    transition: .3s ease-in-out;
+}
+
+.toplu-header{
+    display: flex;
+    padding: 10px;
+    align-items: center;
+    justify-content:center;
+    background-color: rgb(255, 100, 17);
+    font-weight: bolder;
+}
+.toplu-header h3{
+    padding: 10px 30px;
+    font-size: 38px;
+    color: #131313;
+    font-family: cursive;
+    font-weight: 700;
+}
+.araba{
+    width: 100%;
+    background: rgb(0, 39, 165);
+}
+.araba .arabalar{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content:space-evenly;
+}
+.kutu{
+    padding: 23px;
+    margin: 30px 35px;
+    text-align: center;
+    border: 3px solid #00ffe5;
+    border-radius: 2%;
+    cursor: pointer;
+}
+.kutu .img img{
+    height: 390px;
+    width: 260px;
+    border-radius: 8%;
+}
+.kutu .body{
+    margin-top: 15px;
+}
+.kutu .body h2{
+    color: #ffffff;
+    font-size: 28px;
+}
+.kutu .body h3{
+    margin-top: 5px;
+    color: #ffffff;
+    font-size: 22px; 
+}
+.kutu:hover{
+    transform: scale(0.9);
+    transition: .5s ease-in-out;
+    filter: drop-shadow(8px 8px 10px #00f2ff);
+}
+.bebek{
+    width: 100%;
+    background: rgba(239, 32, 125, 0.879);
+}
+.bebek .bebekler{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content:space-evenly;
+}
+.pelus{
+    width: 100%;
+    background: rgb(20, 112, 10);
+}
+.pelus .peluslar{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content:space-evenly;
+}
+.kuttu{
+    width: 100%;
+    background: rgb(57, 110, 111);
+}
+.kuttu .kuttular{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content:space-evenly;
+}
+.iletisim{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content:space-between;
+    background-color: rgb(175, 13, 13);
+}
+.iletisim-box{
+    flex: 1;
+}
+.iletisim-inbox{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 34px 100px;
+    margin-right: 120px;
+    width: 490px;
+    height: 250px;
+    background-color:rgb(171, 206, 250);
+    padding: 10px;
+    border-radius: 25px;
+}
+ .hakkimizda{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.hakkimizda h1{
+    font-size: 37px;
+    color:rgb(4, 135, 7);
+    font-family:sans-serif;
+    font-weight: bolder;
+    font-family: cursive;
+}
+.hakkimizda p{
+    text-align: justify;
+    letter-spacing: 0.75px;
+    line-height: 19px;
+    font-size: 18px;
+    font-weight: 650;
+    color:rgb(20, 4, 4);
+    font-family: cursive;
+}
+.iletisimyazi h2{
+    font-size: 30px;
+    font-family: cursive;
+    font-weight: bold;
+    color:rgb(4, 135, 7);
+}
+.alinacaklar{
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    margin: 3px 0;
+}
+.alinacaklar label{
+    margin-bottom: 2px;
+    color: rgb(20, 4, 4);
+    font-size: 17.5px;
+    font-weight: bold;
+    font-family: cursive;
+}
+.alinacaklar input,textarea{
+    background:none ;
+    width: 100%;
+    height: 25px;
+    padding: 4px;
+    font-size: 15.4px;
+    outline:none;
+    color: rgb(0, 99, 2);
+    border-radius: 5.8px;
+    border: 3.1px solid rgb(20, 4, 4);
+}
+.iletisim-video .videoo{
+    width: auto;
+    height: 550px;
+    margin-left: 300px;
+    border-radius: 25px;
+}
+button{
+    padding: 6.5px;
+    font-size: 15px;
+    background: rgb(4, 135, 7);
+    color: rgb(173, 217, 255);
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: cursive;
+}
+button:hover{
+    background: rgb(161, 188, 255);
+    color: rgb(4, 135, 7);
+}
+
+.footer{
+    background-color: rgb(0, 0, 0);
+    border-top: 2px solid #ffffff;
+}
+.fBox{
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+}
+.isim label{
+    font-size: 30px;
+    font-weight: bolder;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.sosyal-medya a{
+    color: rgb(23, 0, 0);
+    background-color: rgb(255, 255, 255);
+    border-radius: 100%;
+    font-size: 20px;
+    padding: 10px;
+    margin: 5px;
+}
+.kategoriler h2{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.811);
+    border-bottom: 2px solid rgba(227, 227, 227, 0.916);
+}
+.kategoriler h3{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    padding:0px;
+    color: rgba(255, 255, 255, 0.892);
+}
+.kategoriler h3:hover{
+    border-bottom: 2px solid #ffffffe7;
+    border-radius: 5px;
+    color: #ffffff;
+}
+.sosyal-medya a i:hover{
+    transform: scale(1.37);
+    transition: .6s ease-in-out;
+    opacity: .8;
+}
+@media(max-width: 1200px){
+    header{
+        flex-direction: column;
+        height: 150px;
+    }
+    header .baslik a h2{
+        font-size: 50px;
+        margin-top: 25px;
+    }
+    .hamburgerMenu li a{
+        font-size: 22px;
+        display:inline-block;
+        margin-bottom: 20px;
+    }
+    .anayer .yazi p{
+        font-size: 40px;
+    }
+    .anayer .yazi h3{
+        font-size: 50px;
+    }
+    .anayer .sayfalar .no1{
+        height: 160px;
+        width: 250px;
+    }
+    .kutu .img img{
+        height: 420px;
+        width: 280px;
+        border-radius: 8%;
+    }
+    .iletisim-inbox{
+        width: 350px;
+        height: 220px;
+        margin-left: 20px;
+        margin-right: 10%;
+    }
+    .hakkimizda h1{
+        font-size: 28px;
+    }
+    .hakkimizda p{
+        letter-spacing: 0.4px;
+        line-height: 14px;
+        font-size: 17px;
+    }
+    .iletisim-img img{
+        width: 350px;
+        height: 480px;
+    }
+    .iletisimyazi h2{
+        font-size: 23px;
+    }
+    .alinacaklar label{
+        font-size: 14px;
+        margin-top: 0;
+    }
+    .alinacaklar input,textarea{
+        height: 20px;
+        padding: 3px;
+        font-size: 14px;
+    }
+    .iletisim-video .videoo{
+        margin-left: 50px;
+        margin-right: 50px;
+    }
+}
+@media(max-width: 800px){
+    header{
+        flex-direction: column;
+        height: 150px;
+    }
+    header .baslik a h2{
+        font-size: 50px;
+        margin-top: 25px;
+    }
+    .hamburgerMenu{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: fixed;
+        height: 100vh;
+        background-color: rgb(25, 172, 3);
+        top: 0;
+        right: 0;
+        left: 0;
+        z-index: 10;
+        transition: top 2s ease;
+        display: none;
+    }
+    .hamburgerMenu li a{
+        font-size: 28px;
+        color: #641026;
+        font-weight: bolder;
+    }
+    .hamburgerMenu li a:hover{
+        background-color: #f61068c0;
+        border-bottom: 2px solid rgb(255, 251, 0);
+        border-top: 2px solid rgb(255, 251, 0);
+        border-right: 2px solid rgb(255, 251, 0);
+        border-left: 2px solid rgb(255, 251, 0);
+        color: rgb(255, 251, 0);
+        font-size: 30px;
+    }
+    .closeMenu{
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        font-size: 2.15rem;
+        color: #641026;
+    }
+    .openMenu{
+        display: block;
+        right: 20px;
+        font-size: 1.8rem;
+        top: 55px;
+        position: absolute;
+        color: rgb(255, 251, 0);
+    }
+    .ikonlar i{
+        display: inline-block;
+        padding: 11px;
+        font-size: 1.6rem;
+        color: #641026;
+    }
+    .ikonlar i:hover{
+        color: rgb(255, 251, 0);
+    }
+    .anayer .yazi p{
+        font-size: 33px;
+    }
+    .anayer .yazi h3{
+        font-size: 44px;
+    }
+    .anayer .sayfalar .no1{
+        height: 130px;
+        width: 190px;
+        margin:5% 10%;
+    }
+    .isim label{
+        font-size: 25px;
+    }
+    .sosyal-medya a{
+        font-size: 16px;
+    }
+    .kategoriler h2{
+        font-size: 20px;
+    }
+    .kategoriler h3{
+        font-size: 13.7px;
+        padding: 0;
+    }
+    .kutu .img img{
+        height: 390px;
+        width: 260px;
+        border-radius: 8%;
+    }
+    .iletisim-inbox{
+        width: 280px;
+        height: 220px;
+        margin-left: 40px;
+        margin-right: 20px;
+    }
+    .hakkimizda h1{
+        font-size: 22px;
+    }
+    .hakkimizda p{
+        letter-spacing: 0.4px;
+        line-height: 14px;
+        font-size: 15px;
+    }
+    .iletisim-img img{
+        width: 264px;
+        height: 400px;
+    }
+    .iletisimyazi h2{
+        font-size: 20px;
+        margin-top: 3px;
+    }
+    .alinacaklar label{
+        font-size: 14px;
+    }
+    .alinacaklar input,textarea{
+        height: 20px;
+        padding: 3px;
+        font-size: 14px;
+    }
+    .iletisim-video .videoo{
+        width: 220px;
+        margin-left: 40px;
+        border-radius: 27px;
+        margin-right: 10px;
+    }
+}
+@media(max-width: 600px){
+    header{
+        flex-direction: column;
+        height: 150px;
+    }
+    header .baslik a h2{
+        font-size: 45px;
+        margin-top: 25px;
+    }
+    .hamburgerMenu{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: fixed;
+        height: 100vh;
+        background-color: rgb(25, 172, 3);
+        top: 0;
+        right: 0;
+        left: 0;
+        z-index: 10;
+        transition: top 2s ease;
+        display: none;
+    }
+    .hamburgerMenu li a{
+        font-size: 25px;
+        display:inline-block;
+        margin-bottom: 20px;
+        color: #4e0015;
+        font-weight: bolder;
+    }
+    .hamburgerMenu li a:hover{
+        background-color: #f61068c0;
+        border-bottom: 2px solid rgb(255, 251, 0);
+        border-top: 2px solid rgb(255, 251, 0);
+        border-right: 2px solid rgb(255, 251, 0);
+        border-left: 2px solid rgb(255, 251, 0);
+        color: rgb(255, 251, 0);
+        font-size: 28px;
+    }
+    .closeMenu{
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        font-size: 2.15rem;
+        color: #4e0015;
+    }
+    .openMenu{
+        display: block;
+        right: 20px;
+        font-size: 1.8rem;
+        top: 55px;
+        position: absolute;
+        color:rgb(255, 251, 0) ;
+    }
+    .ikonlar i{
+        display: inline-block;
+        padding: 11px;
+        font-size: 1.6rem;
+        color: #5a0219;
+    }
+    .ikonlar i:hover{
+        color:rgb(255, 251, 0) ;
+    }
+    .anayer .yazi p{
+        font-size: 30px;
+    }
+    .anayer .yazi h3{
+        font-size: 36px;
+    }
+    .anayer .sayfalar .no1{
+        height: 130px;
+        width: 160px;
+        margin:8% 5%;
+    }
+    .anayer .sayfalar .no1 a{
+        font-size: 29px;
+    }
+    .kutu .img img{
+        height: 360px;
+        width: 240px;
+        border-radius: 8%;
+    }
+    .isim label{
+        font-size: 18px;
+    }
+    .sosyal-medya a{
+        font-size: 14px;
+    }
+    .kategoriler h2{
+        font-size: 15px;
+    }
+    .kategoriler h3{
+        font-size: 10px;
+        padding: 0;
+    }
+    .iletisim-inbox{
+        width: 210px;
+        height: 250px;
+        margin-left: 10%;
+        margin-right: 30px;
+    }
+    .hakkimizda h1{
+        font-size: 18px;
+    }
+    .hakkimizda p{
+        letter-spacing: 0.4px;
+        line-height: 12px;
+        font-size: 13px;
+    }
+    .iletisim-img img{
+        width: 230px;
+        height: 380px;
+    }
+    .iletisimyazi h2{
+        font-size: 18px;
+        margin-top: 3px;
+    }
+    .alinacaklar label{
+        font-size: 13px;
+    }
+    .alinacaklar input,textarea{
+        height: 19px;
+        padding: 3px;
+        font-size: 11px;
+    }
+    .iletisim-video .videoo{
+        width: 205px;
+        margin-left: 30px;
+        border-radius: 27px;
+    }
+}
